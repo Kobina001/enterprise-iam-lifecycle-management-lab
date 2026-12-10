@@ -369,7 +369,6 @@ The project repository is organized to separate implementation scripts, document
   - `09-joiner-mover-leaver-process.md`
   - `10-audit-and-reporting.md`
   - `11-security-controls.md`
-  - `12-testing-and-results.md`
 - `scripts/`
   - `Invoke-JMLOnboarding.ps1`
   - `IAMAuditReport.ps1`
