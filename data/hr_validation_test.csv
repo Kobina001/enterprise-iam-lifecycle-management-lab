@@ -1,0 +1,7 @@
+<CodeBlock language="csv" editable>
+FirstName,LastName,Department,Email
+Test,Employee,IT,test.employee@example.com
+Test,Employee,Finance,test.employee@example.com
+Invalid,Department,Marketing,invalid.department@example.com
+Missing,Email,HR,
+</CodeBlock>

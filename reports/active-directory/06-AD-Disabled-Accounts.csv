@@ -1,0 +1,5 @@
+﻿"SamAccountName","Name","Department","whenCreated","LastLogonDate","DistinguishedName"
+"Guest","Guest",,"12/8/2026 4:40:18 AM",,"CN=Guest,CN=Users,DC=asap,DC=corp,DC=com"
+"krbtgt","krbtgt",,"12/8/2026 4:43:02 AM",,"CN=krbtgt,CN=Users,DC=asap,DC=corp,DC=com"
+"ama.mensah","Ama Mensah","IT","12/8/2026 11:56:06 PM",,"CN=Ama Mensah,OU=IT,OU=EnterpriseUsers,DC=asap,DC=corp,DC=com"
+"joel.test","joel Test","Finance","12/9/2026 6:20:49 AM",,"CN=joel Test,OU=Finance,OU=EnterpriseUsers,DC=asap,DC=corp,DC=com"

@@ -1,0 +1,4 @@
+﻿"DisplayName","Id","GpoStatus","CreationTime","ModificationTime","Description"
+"Default Domain Policy","31b2f340-016d-11d2-945f-00c04fb984f9","AllSettingsEnabled","12/8/2026 4:40:14 AM","12/8/2026 7:49:28 AM",
+"Default Domain Controllers Policy","6ac1786c-016f-11d2-945f-00c04fb984f9","AllSettingsEnabled","12/8/2026 4:40:14 AM","12/8/2026 4:40:14 AM",
+"GPO-Deny-Interactive-Logon-ServiceAccounts","811dd3da-7a8d-4dc8-99fb-99438a787a22","AllSettingsEnabled","12/9/2026 12:51:52 AM","12/9/2026 12:56:06 AM",

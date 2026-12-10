@@ -1,0 +1,6 @@
+﻿"PrivilegedGroup","MemberName","MemberUsername","MemberType","MemberDN"
+"Domain Admins","Administrator","Administrator","user","CN=Administrator,CN=Users,DC=asap,DC=corp,DC=com"
+"Enterprise Admins","Administrator","Administrator","user","CN=Administrator,CN=Users,DC=asap,DC=corp,DC=com"
+"Schema Admins","Administrator","Administrator","user","CN=Administrator,CN=Users,DC=asap,DC=corp,DC=com"
+"Group Policy Creator Owners","Administrator","Administrator","user","CN=Administrator,CN=Users,DC=asap,DC=corp,DC=com"
+"Administrators","Administrator","Administrator","user","CN=Administrator,CN=Users,DC=asap,DC=corp,DC=com"

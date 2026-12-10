@@ -1,0 +1,8 @@
+﻿"OUName","Description","Created","DistinguishedName"
+"Domain Controllers","Default container for domain controllers","12/8/2026 4:40:15 AM","OU=Domain Controllers,DC=asap,DC=corp,DC=com"
+"EnterpriseUsers",,"12/8/2026 6:36:30 AM","OU=EnterpriseUsers,DC=asap,DC=corp,DC=com"
+"SecurityGroups",,"12/8/2026 6:37:08 AM","OU=SecurityGroups,DC=asap,DC=corp,DC=com"
+"ServiceAccounts",,"12/8/2026 6:37:44 AM","OU=ServiceAccounts,DC=asap,DC=corp,DC=com"
+"IT",,"12/8/2026 6:39:32 AM","OU=IT,OU=EnterpriseUsers,DC=asap,DC=corp,DC=com"
+"Finance",,"12/8/2026 6:56:17 AM","OU=Finance,OU=EnterpriseUsers,DC=asap,DC=corp,DC=com"
+"HR",,"12/8/2026 6:56:43 AM","OU=HR,OU=EnterpriseUsers,DC=asap,DC=corp,DC=com"
