@@ -393,7 +393,7 @@ Provisioning errors are recorded rather than silently ignored.
 
 These controls help make the onboarding process more predictable, auditable, and manageable.
 
-## **4.13 Evidence **
+## **4.13 Evidence**
 
 | Evidence                                   | Purpose                                                                                  |
 | ------------------------------------------ | ---------------------------------------------------------------------------------------- |
@@ -420,6 +420,3 @@ The implementation demonstrates how PowerShell can reduce repetitive identity ad
 
 It also establishes the foundation for the subsequent hybrid identity integration with JumpCloud.
 
-**Next document: 05. Service Account Governance**
-
-That document will cover the three service accounts, ownership and purpose metadata, group classification, interactive logon restrictions, least-privilege considerations, and the password-expiration exception for `svc_jc_adsync`.
