@@ -408,10 +408,6 @@ Refer to the individual script documentation for execution requirements and outp
 
 This repository documents a personal educational and technical lab project. All employee records are synthetic and intended for demonstration purposes.
 
-The environment is not intended to represent a complete production IAM deployment. Configuration values, permissions, and operational procedures should be reviewed and adapted before use in a real organization.
-
-No real passwords, API keys, private certificates, access tokens, or other authentication secrets should be included in this repository.
-
 ## Author
 
 **Nana Kobina Ansah Mensah**
