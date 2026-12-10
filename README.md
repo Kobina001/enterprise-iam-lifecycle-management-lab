@@ -271,9 +271,12 @@ enterprise-iam-lifecycle-management-lab/
 ├── scripts/
 │   ├── Invoke-JMLOnboarding.ps1
 │   └── Get-IAMAuditReport.ps1
+|   └── Import_Employees.ps1
+|   └── Service_Account_Creation.ps1
 │
 ├── data/
 │   └── hr_newhires_sample.csv
+|   └── hr_validation_test.csv
 │
 ├── reports/
 │   ├── active-directory/
