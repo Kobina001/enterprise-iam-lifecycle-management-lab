@@ -266,7 +266,7 @@ enterprise-iam-lifecycle-management-lab/
 │   ├── 09-joiner-mover-leaver-process.md
 │   ├── 10-audit-and-reporting.md
 │   ├── 11-security-controls.md
-│   └── 12-testing-and-results.md
+│   
 │
 ├── scripts/
 │   ├── Invoke-JMLOnboarding.ps1
@@ -308,8 +308,6 @@ The project included functional testing across the major IAM components.
 | Application Access | Authorized and unauthorized access scenarios |
 | JML | Joiner, mover and leaver lifecycle exercises |
 | Audit and Reporting | Generation of 13 CSV reports |
-
-Detailed test descriptions and results are available in [`documentation/12-testing-and-results.md`](documentation/12-testing-and-results.md).
 
 ## Security Considerations
 
@@ -368,7 +366,6 @@ The `documentation/` directory contains the detailed technical documentation for
 | [09 — Joiner-Mover-Leaver Process](documentation/09-joiner-mover-leaver-process.md) | Identity lifecycle scenarios |
 | [10 — Audit and Reporting](documentation/10-audit-and-reporting.md) | Automated directory audit reports |
 | [11 — Security Controls](documentation/11-security-controls.md) | Implemented security controls |
-| [12 — Testing and Results](documentation/12-testing-and-results.md) | Test scenarios and outcomes |
 
 ## Running the PowerShell Scripts
 
