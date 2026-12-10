@@ -42,7 +42,8 @@ Active Directory remains the authoritative identity source. JumpCloud receives t
 
 The following diagram represents the logical architecture and the main identity flows implemented in the lab.
 
-architecture/architecture-diagram.png
+![Enterprise IAM Architecture](architecture/architecture-diagram.png)
+
 
 ## **2.3 On-Premises Infrastructure**
 
